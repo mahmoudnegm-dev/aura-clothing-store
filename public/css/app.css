@@ -454,3 +454,11 @@ html[lang="ar"] .footer__col h4{letter-spacing:0;text-transform:none;font-size:1
   .hero__badge{inset-inline-start:auto;inset-inline-end:12px;bottom:12px}
   .buy .btn{flex:1}
 }
+
+/* demo notice */
+.demo-banner{
+  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;
+  background:#fdf1d8;border:1px solid #f0dcae;color:#7a5300;
+  border-radius:12px;padding:12px 16px;margin:18px 0 0;font-size:13.5px;line-height:1.5;
+}
+.demo-banner strong{font-weight:800}

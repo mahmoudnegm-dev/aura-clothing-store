@@ -4,6 +4,7 @@
 
 @section('content')
     <div class="container page-head">
+        @include('store.partials.demo-notice')
         <div class="steps">
             <span class="is-done">1. {{ __('shop.cart.title') }}</span>
             <span>→</span>

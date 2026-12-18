@@ -1,6 +1,10 @@
 <?php
 
 return [
+    'demo' => [
+        'title' => 'Demo build over HTTP',
+        'text' => 'This demo has no SSL certificate yet. Do not enter real data (passwords, orders, addresses) until HTTPS is enabled.',
+    ],
     'common' => [
         'skip' => 'Skip to content',
         'menu' => 'Menu',

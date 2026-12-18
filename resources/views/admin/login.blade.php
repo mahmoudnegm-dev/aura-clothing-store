@@ -14,6 +14,10 @@
             <span class="login__mark">{{ mb_substr(store_name(), 0, 1) }}</span>
             <strong>{{ store_name() }}</strong>
         </div>
+        <div class="demo-banner" role="note">
+            <strong>{{ __('shop.demo.title') }}</strong>
+            <span>{{ __('shop.demo.text') }}</span>
+        </div>
         <h1>{{ __('admin.login.heading') }}</h1>
         <p>{{ __('admin.login.subtitle') }}</p>
 
