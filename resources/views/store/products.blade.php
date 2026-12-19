@@ -4,7 +4,7 @@
 @section('body_class', 'listing-page')
 
 @section('content')
-    <div class="container page-head">
+    <div class="container">
         <nav class="breadcrumb">
             <a href="{{ route('home') }}">{{ __('shop.nav.home') }}</a>
             <span>/</span>
@@ -16,14 +16,23 @@
                 <span>{{ __('shop.nav.shop') }}</span>
             @endif
         </nav>
-        <h1 class="page-title">{{ $category ? $category->name : __('shop.listing.title') }}</h1>
-        @if ($category && $category->description)
-            <p class="lead" style="margin-top:10px">{{ $category->description }}</p>
-        @endif
+        <div class="page-head">
+            <div>
+                <h1 class="page-title">{{ $category ? $category->name : __('shop.listing.title') }}</h1>
+                @if ($category && $category->description)
+                    <p class="lead">{{ $category->description }}</p>
+                @endif
+            </div>
+        </div>
     </div>
 
     <div class="container listing">
-        <aside class="filters">
+        <aside class="filters" data-filters>
+            <button type="button" class="filters__toggle" data-filters-toggle aria-expanded="false" aria-controls="filters-body">
+                <span>{{ __('shop.filters.title') }}</span>
+                <span class="caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="filters__body" id="filters-body">
             <form method="get" action="{{ $category ? route('category.show', $category->slug) : route('products.index') }}">
                 <div class="filters__group">
                     <h4>{{ __('shop.filters.search') }}</h4>
@@ -78,6 +87,7 @@
                     <a href="{{ $category ? route('category.show', $category->slug) : route('products.index') }}" class="btn btn--ghost btn--sm">{{ __('shop.filters.reset') }}</a>
                 </div>
             </form>
+            </div>
         </aside>
 
         <div>
@@ -99,7 +109,7 @@
             </div>
 
             @if ($products->count())
-                <div class="grid-products">
+                <div class="grid grid--products">
                     @foreach ($products as $product)
                         @include('store.partials.product-card', ['product' => $product])
                     @endforeach

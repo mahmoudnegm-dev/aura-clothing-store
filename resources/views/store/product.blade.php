@@ -105,6 +105,7 @@
                                             title="{{ $color['name'] }}" aria-label="{{ $color['name'] }}"
                                             @if (! $color['in_stock']) disabled @endif>
                                         <span style="background:{{ $color['hex'] ?: '#ddd' }}"></span>
+                                        <span class="color-btn__name">{{ $color['name'] }}</span>
                                     </button>
                                 @endforeach
                             </div>
@@ -120,6 +121,7 @@
                         <button type="submit" class="btn btn--accent" data-add-to-cart @disabled(! $product->in_stock)>
                             {{ __('shop.product.add_to_cart') }}
                         </button>
+
                         @if (setting('whatsapp'))
                             <a class="btn btn--ghost" target="_blank" rel="noopener"
                                href="https://wa.me/{{ preg_replace('/\D/', '', setting('whatsapp')) }}?text={{ urlencode($product->name.' — '.route('product.show', $product->slug)) }}">
@@ -134,6 +136,17 @@
                     </p>
                 </form>
 
+                @php($isWished = in_array($product->id, $wishlistIds ?? [], true))
+                <form action="{{ route('wishlist.toggle', $product) }}" method="post" class="pdp-wish" data-wish-form
+                      data-label-save="{{ __('shop.wishlist.save') }}" data-label-saved="{{ __('shop.wishlist.saved') }}">
+                    @csrf
+                    <button type="submit" class="wish-btn wish-btn--lg {{ $isWished ? 'is-on' : '' }}"
+                            aria-pressed="{{ $isWished ? 'true' : 'false' }}" aria-label="{{ __('shop.wishlist.toggle') }}">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="{{ $isWished ? 'currentColor' : 'none' }}" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.35-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.65 12 20 12 20Z"/></svg>
+                        <span data-wish-label>{{ $isWished ? __('shop.wishlist.saved') : __('shop.wishlist.save') }}</span>
+                    </button>
+                </form>
+
                 <div class="info__meta">
                     @if ($product->sku)
                         <span><strong>{{ __('shop.product.sku') }}:</strong> {{ $product->sku }}</span>
@@ -145,7 +158,21 @@
                 <div class="accordion">
                     <details open>
                         <summary>{{ __('shop.product.details') }}</summary>
-                        <p>{{ $product->description ?: __('shop.product.no_details') }}</p>
+                        <ul class="spec-list">
+                            @if ($product->material)
+                                <li><span>{{ __('shop.product.material') }}</span><strong>{{ $product->material }}</strong></li>
+                            @endif
+                            @if (count($sizes))
+                                <li><span>{{ __('shop.product.size') }}</span><strong>{{ implode(' · ', $sizes) }}</strong></li>
+                            @endif
+                            @if (count($colors))
+                                <li><span>{{ __('shop.product.color') }}</span><strong>{{ implode(' · ', array_column($colors, 'name')) }}</strong></li>
+                            @endif
+                            @if ($product->sku)
+                                <li><span>{{ __('shop.product.sku') }}</span><strong dir="ltr">{{ $product->sku }}</strong></li>
+                            @endif
+                            <li><span>{{ __('shop.product.payment') }}</span><strong>{{ __('shop.product.cod') }}</strong></li>
+                        </ul>
                     </details>
                     <details>
                         <summary>{{ __('shop.product.delivery_title') }}</summary>
@@ -229,7 +256,7 @@
                         <h2 class="section__title">{{ __('shop.product.related_title') }}</h2>
                     </div>
                 </div>
-                <div class="grid-products">
+                <div class="grid grid--products">
                     @foreach ($related as $item)
                         @include('store.partials.product-card', ['product' => $item])
                     @endforeach

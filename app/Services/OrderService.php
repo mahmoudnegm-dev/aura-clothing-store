@@ -18,6 +18,7 @@ class OrderService
     {
         return DB::transaction(function () use ($customer, $items, $totals) {
             $order = Order::create([
+                'user_id' => $customer['user_id'] ?? null,
                 'order_number' => Order::nextNumber(),
                 'customer_name' => $customer['name'],
                 'customer_phone' => $customer['phone'],

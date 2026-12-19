@@ -51,6 +51,7 @@ class CheckoutController extends Controller
             'city' => $data['city'],
             'address' => $data['address'],
             'notes' => $data['notes'] ?? null,
+            'user_id' => $request->user()?->id,
         ], $items, $totals);
 
         Cart::clear();

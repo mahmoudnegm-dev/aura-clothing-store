@@ -1,101 +1,114 @@
-# Aura Store — Clothing E-commerce (Laravel)
+# Aura — Clothing Store (Laravel)
 
-A complete, production-shaped online clothing store: storefront + admin dashboard, Arabic (RTL) and English, cash on delivery, sizes and colours per product, and a real database.
+A clothing store for the Egyptian market: Arabic (RTL) and English, sizes and colours per product, cash on delivery, a customer account area, and an admin dashboard. Built with Laravel and plain JavaScript — no React, no CSS framework.
 
-**Live demo:** https://aura-clothing.infinityfreeapp.com
+**Live site:** https://aura-clothing.infinityfreeapp.com
 
-> **Demo notice:** the live copy is a demo build on free hosting, served over HTTPS with a valid certificate. Treat it as a demo: do not enter real passwords, orders, addresses or customer data there. The dashboard login lives at `/admin/login` on that host.
->
-> **The live catalog is intentionally empty:** no demo products, prices or orders. Add real products from the admin dashboard.
+The live site runs on free hosting (InfinityFree). Orders placed there are written to the store database. Payment is cash on delivery only; no card data is collected or stored.
 
 ---
 
-## متجر ملابس كامل (Laravel)
+## What is in the store
 
-متجر إلكتروني كامل — واجهة متجر + لوحة تحكم — عربي (RTL) وإنجليزي، دفع عند الاستلام، مقاسات وألوان لكل منتج، وقاعدة بيانات حقيقية.
+**Catalogue:** 40 products across 8 categories (t-shirts, shirts, hoodies, jackets, trousers, jeans, sportswear, accessories), 173 size/colour variants, EGP prices, stock per variant, SKU, material, and optional sale prices. Product photography is illustrated artwork generated for this repository (`tools/gen_images.py`) — every image file is committed, nothing is loaded from an external host.
 
-- **النسخة الحية ديمو على استضافة مجانية مع HTTPS وشهادة سارية**: برضه متسجلش فيها بيانات حقيقية — باسوردات، أوردرات، عناوين، أو بيانات عملاء — لأنها نسخة تجريبية ممكن تتمسح.
-- **الكتالوج على الموقع الحي فاضي بالقصد:** مفيش منتجات أو أسعار أو أوردرات وهمية. ضيف منتجاتك الحقيقية من لوحة التحكم.
+**Pages**
 
----
+| Page | Route | Notes |
+| --- | --- | --- |
+| Home | `/` | Hero, category strip, new arrivals, featured pieces, editorial sections |
+| Shop | `/shop` | Search, size, colour, price range, sort, pagination; filters collapse behind a toggle on mobile |
+| Categories | `/categories` | Category index |
+| Category | `/category/{slug}` | Same listing, scoped to one category |
+| Product | `/product/{slug}` | Gallery, size and colour pickers, stock, quantity, wishlist, reviews, related products |
+| Cart | `/cart` | Quantity updates, stock-aware limits, coupon field |
+| Checkout | `/checkout` | Name, phone, governorate, city, address, notes, cash on delivery |
+| Order confirmation | `/order/{number}` | Order summary and status |
+| Order tracking | `/track` | Look up an order by number and phone |
+| Login / Register | `/login`, `/register` | Customer accounts |
+| My account | `/account` | Profile, password change, recent orders |
+| My orders | `/account/orders` | Order history for the signed-in customer |
+| Wishlist | `/wishlist` | Saved products; toggle works with or without JavaScript |
+| About / Contact / FAQ | `/about`, `/contact`, `/faq` | Contact form is stored in the database and read in the dashboard |
 
-## Features
+Arabic and English are both complete; the layout switches direction with the language.
 
-### Storefront
-- Home page with hero, categories, new arrivals, featured pieces, and real customer reviews.
-- Category pages and a full shop page with search, size filter, colour filter, price range and sorting.
-- Product page: image gallery, price and discount badge, size chips, colour swatches, per-variant stock, quantity picker, related products.
-- Cart: quantity updates, stock-aware limits, coupon codes (percentage or fixed, with minimum order, usage limits and expiry).
-- Checkout: guest checkout with name, phone, governorate, city, address and notes; **cash on delivery** only.
-- Order confirmation page with a status timeline, plus order tracking by order number + phone number.
-- Product reviews: submitted by customers, published after admin approval, marked "verified purchase" when the reviewer bought the item.
-- Arabic (RTL) / English toggle, mobile-first responsive design, SEO meta tags.
+## Design and motion
 
-### Admin dashboard (`/admin`)
-- Dashboard with today's orders and revenue, pending orders, total revenue, products, pending reviews, low-stock list and best sellers — all from real data.
-- Products: bilingual names and descriptions, category, SKU, price and compare-at price, images (multiple, re-encoded on upload), and a sizes × colours variant grid with stock and price adjustment per variant.
-- Categories: bilingual, image, ordering, visibility.
-- Orders: list with filters and search, order detail, status changes (pending → confirmed → shipped → delivered / cancelled) with a status history, and automatic restock when an order is cancelled.
-- Coupons, customers (derived from orders), review moderation, reports (daily sales chart, top products, orders by status, low stock).
-- Store settings: store name, tagline, about text, phone, WhatsApp, email, address, currency symbol, shipping cost, free-shipping threshold, social links.
+A single design system lives in `public/css/app.css`: colour and type tokens, a display serif paired with a clean sans, pill buttons, cards, form controls, tables, empty states, skeletons and print styles. Each page composes those primitives rather than inventing local styles.
 
-## Tech stack
-- **Laravel 13** (PHP 8.3+), Blade templates, no JS build step.
-- **MySQL** in production (SQLite for local development and tests).
-- Hand-written CSS (`public/css/app.css`, `public/css/admin.css`) and vanilla JS (`public/js/app.js`, `public/js/admin.js`).
-- Google Fonts (Cairo for Arabic, Manrope/Instrument Serif for Latin).
+Motion is a thin layer on top, not a library: `public/js/app.js` adds scroll reveals through `IntersectionObserver`, staggered card sequencing, an image-first reveal on product and category cards, animated link underlines, a pointer parallax on the home hero, and optional smooth scrolling through Lenis (`public/vendor/lenis.min.js`, 13 KB, vendored — no CDN dependency).
 
-## Security
-- CSRF protection on every form; Blade auto-escaping everywhere.
-- Validation on all input (server-side), including Egyptian mobile-number format for orders.
-- Login throttling (5 attempts / minute) plus per-account rate limiting; tracking endpoint rate-limited.
-- Admin area behind `auth` + `is_admin` middleware; guests are redirected to the admin login.
-- Uploaded images are validated, re-encoded with GD (strips embedded payloads) and stored under `public/uploads`.
-- `.env`, `vendor/`, `storage/`, `composer.json` and other internals are blocked from the web root by `.htaccess`.
+Rules the motion follows:
 
-## Project structure (the parts that matter)
-```
-app/Http/Controllers/Store/    storefront controllers
-app/Http/Controllers/Admin/    dashboard controllers
-app/Models/                    Product, ProductVariant, Category, Order, OrderItem, Coupon, Review, Setting
-app/Support/Cart.php           session cart, coupons and totals
-app/Services/OrderService.php  transactional order placement + stock handling
-app/Services/ImageService.php  validated image re-encoding
-resources/views/store/         storefront views
-resources/views/admin/         dashboard views
-resources/lang/{ar,en}/        all UI strings
-database/migrations/           schema
-tests/Feature/                 automated tests
-```
+- Every reveal is gated on `html.js-motion`, so content is fully visible if JavaScript fails.
+- `prefers-reduced-motion: reduce` turns off reveals, the hero entrance and smooth scrolling.
+- Only `opacity`, `transform` and `clip-path` are animated; the parallax is pointer-only and disabled on small screens.
+- GSAP was evaluated and removed: it added ~70 KB for effects the platform APIs already cover.
 
-## Local setup
+## Stack
+
+- Laravel 13 (PHP 8.3), MySQL
+- Blade templates, plain ES2020 JavaScript, one hand-written stylesheet
+- Lenis for smooth scrolling (vendored)
+- No build step: assets are served directly from `public/`
+
+## Running locally
+
 ```bash
 composer install
 cp .env.example .env
 php artisan key:generate
-
-# SQLite (default)
-touch database/database.sqlite
+# set DB_* in .env, then:
 php artisan migrate --seed
-
 php artisan serve
 ```
-Set `SHOP_ADMIN_EMAIL`, `SHOP_ADMIN_PASSWORD` and `SHOP_ADMIN_NAME` in `.env` before running `php artisan db:seed` to create the dashboard account.
 
-The seeder also creates three starter categories (Men / Women / Kids) and default store settings. It never creates products.
+`php artisan db:seed --class=CatalogSeeder` loads the catalogue (idempotent by slug; `--fresh` clears catalogue rows only).
 
 ## Tests
-```bash
-php artisan test
+
 ```
-50 feature tests / 159 assertions covering the storefront, cart, coupons, checkout, order tracking, review moderation, admin CRUD, order status changes, authorization and XSS escaping.
+php artisan test
+# 64 passed (217 assertions)
+```
 
-## Deployment notes
+Feature tests cover the storefront pages, cart maths, checkout validation, order creation and stock movement, customer authentication, account pages, wishlist, contact form, admin authorization (a signed-in customer gets 403 on admin routes), and language switching. There is no CI pipeline and no coverage badge — the numbers above are what `php artisan test` prints locally.
 
-**HTTPS is required before real use.** The current live copy is a demo on free hosting with HTTPS enabled (valid certificate) and `APP_URL` set to the https address. Before real customers or real admin use, move it to a host you control with a certificate for your own domain.
-- Point the web root at `public/` if you can. On shared hosting where the document root is fixed, the included root `.htaccess` rewrites every request into `public/`.
-- `storage/` and `bootstrap/cache/` must be writable by PHP.
-- Production `.env` needs `APP_ENV=production`, `APP_DEBUG=false`, a real `APP_KEY`, and MySQL credentials.
+## Security notes
 
-## License
-MIT
+- Admin routes are protected by the `admin` guard and a role check on the server; hiding a menu item is never the control.
+- Customer routes (`/account`, `/wishlist`, checkout submission) require authentication or a valid session.
+- All forms are CSRF-protected; login and register are rate limited.
+- No credentials, API keys or tokens are committed. `.env.example` holds placeholders only; the real `.env` stays on the server.
+- Dashboard credentials are held by the store owner and are not published in this repository or its documentation.
+- Prices and totals are recalculated on the server at checkout; the browser never supplies the amount charged.
+
+## Deployment (InfinityFree, free plan)
+
+The account root is the Laravel application; `htdocs` plays the role of `public`. Deploy steps used here:
+
+1. Upload changed files over FTP (`ftpupload.net`, root `/htdocs`). Every uploaded file's byte count is verified after transfer — this host regularly truncates uploads to zero bytes without returning an error.
+2. Larger changes ship as a small zip of the changed files, extracted by a temporary PHP script with a token, which is deleted right after use.
+3. After any Blade change, compiled views are cleared (`view:clear`), otherwise the previous HTML keeps rendering.
+4. Images must be uploaded as `<name>.jpg.txt` and renamed on the server: this FTP host replaces direct `.jpg`/`.png` uploads with a different file.
+
+## Known limitations
+
+- Payment is cash on delivery only.
+- Product photos are generated illustrations, not photographs of real stock.
+- Ratings appear only when a real customer leaves a review; no seeded reviews.
+- The free hosting tier has no queue worker, so mail and other queued work runs synchronously or not at all.
+- Coupons exist in the data model and cart, but no coupon management screen is built in the dashboard yet.
+
+---
+
+## ملخص بالعربي
+
+متجر ملابس كامل مبني بـLaravel: 40 منتج في 8 أقسام، مقاسات وألوان ومخزون لكل منتج، أسعار بالجنيه المصري، دفع عند الاستلام، عربي (RTL) وإنجليزي، وحساب عميل فيه أوردراته والمفضلة.
+
+- الصفحات: الرئيسية، شوب (بحث وفلاتر وترتيب)، الأقسام، صفحة المنتج، السلة، الشيك أوت، تأكيد الأوردر، تتبع الأوردر، تسجيل الدخول/حساب جديد، حسابي، أوردراتي، المفضلة، من نحن، اتصل بنا، الأسئلة الشائعة.
+- التصميم: نظام تصميم واحد في `public/css/app.css` + طبقة موشن صغيرة في `public/js/app.js` (ظهور عند التمرير، تسلسل للكروت، صورة قبل النص، خطوط متحركة للينكات، Lenis للسكرول الناعم)، بتحترم `prefers-reduced-motion` وبتحافظ على ظهور المحتوى لو الجافاسكريبت وقع.
+- الأسعار والإجماليات بتتحسب على السيرفر، والدفع كاش عند الاستلام بس.
+- مفيش أي أسرار في الريبو، وبيانات الدخول للوحة التحكم مع صاحب المتجر.
+- التستات: `php artisan test` → 64 اختبار ناجح.

@@ -108,7 +108,7 @@
             </div>
 
             @if ($latest->count())
-                <div class="grid-products">
+                <div class="grid grid--products">
                     @foreach ($latest as $product)
                         @include('store.partials.product-card', ['product' => $product])
                     @endforeach
@@ -132,7 +132,7 @@
                         <h2 class="section__title">{{ __('shop.home.featured_title') }}</h2>
                     </div>
                 </div>
-                <div class="grid-products">
+                <div class="grid grid--products">
                     @foreach ($featured as $product)
                         @include('store.partials.product-card', ['product' => $product])
                     @endforeach

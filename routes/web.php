@@ -10,7 +10,11 @@ use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\ReportController;
 use App\Http\Controllers\Admin\ReviewController as AdminReviewController;
 use App\Http\Controllers\Admin\SettingController;
+use App\Http\Controllers\Store\AccountController;
+use App\Http\Controllers\Store\AuthController as StoreAuthController;
 use App\Http\Controllers\Store\CartController;
+use App\Http\Controllers\Store\ContactController;
+use App\Http\Controllers\Store\WishlistController;
 use App\Http\Controllers\Store\CheckoutController;
 use App\Http\Controllers\Store\HomeController;
 use App\Http\Controllers\Store\LocaleController;
@@ -47,6 +51,32 @@ Route::get('/order/{orderNumber}', [TrackController::class, 'show'])->name('orde
 
 Route::get('/about', [PageController::class, 'about'])->name('about');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::post('/contact', [ContactController::class, 'store'])
+    ->middleware('throttle:5,1')->name('contact.send');
+Route::get('/faq', [PageController::class, 'faq'])->name('faq');
+Route::get('/categories', [PageController::class, 'categories'])->name('categories.index');
+
+Route::middleware('guest')->group(function () {
+    Route::get('/login', [StoreAuthController::class, 'showLogin'])->name('login');
+    Route::post('/login', [StoreAuthController::class, 'login'])
+        ->middleware('throttle:6,1')->name('login.attempt');
+    Route::get('/register', [StoreAuthController::class, 'showRegister'])->name('register');
+    Route::post('/register', [StoreAuthController::class, 'register'])
+        ->middleware('throttle:6,1')->name('register.attempt');
+});
+
+Route::post('/logout', [StoreAuthController::class, 'logout'])->name('logout');
+
+Route::middleware('auth')->group(function () {
+    Route::get('/account', [AccountController::class, 'index'])->name('account.index');
+    Route::post('/account', [AccountController::class, 'update'])->name('account.update');
+    Route::get('/account/orders', [AccountController::class, 'orders'])->name('account.orders');
+    Route::get('/account/orders/{orderNumber}', [AccountController::class, 'order'])->name('account.order');
+
+    Route::get('/wishlist', [WishlistController::class, 'index'])->name('wishlist.index');
+    Route::post('/wishlist/{product}', [WishlistController::class, 'toggle'])->name('wishlist.toggle');
+    Route::delete('/wishlist/{product}', [WishlistController::class, 'destroy'])->name('wishlist.destroy');
+});
 
 Route::prefix('admin')->name('admin.')->group(function () {
     Route::get('login', [AuthController::class, 'showLogin'])->name('login');

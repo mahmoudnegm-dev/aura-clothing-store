@@ -1,0 +1,1230 @@
+{
+  "categories": [
+    {
+      "slug": "tshirts",
+      "name_ar": "تيشيرتات",
+      "name_en": "T-Shirts",
+      "description_ar": "تيشيرتات قطنية بقصات مختلفة، من الأساسي للاوفرسايز.",
+      "description_en": "Cotton tees in every cut, from essentials to oversized.",
+      "image": "images/categories/tshirts.jpg"
+    },
+    {
+      "slug": "shirts",
+      "name_ar": "قمصان",
+      "name_en": "Shirts",
+      "description_ar": "قمصان كتان وأكسفورد وساتان تلبس شغل وخروج.",
+      "description_en": "Linen, oxford and satin shirts for work and weekends.",
+      "image": "images/categories/shirts.jpg"
+    },
+    {
+      "slug": "hoodies",
+      "name_ar": "هوديز",
+      "name_en": "Hoodies",
+      "description_ar": "هوديز ثقيلة ناعمة من جوه، بقصات أوفرسايز وكروب.",
+      "description_en": "Heavyweight hoodies, soft inside, oversized and cropped cuts.",
+      "image": "images/categories/hoodies.jpg"
+    },
+    {
+      "slug": "jackets",
+      "name_ar": "جاكيتات",
+      "name_en": "Jackets",
+      "description_ar": "جاكيتات جينز وبومبر وبليزر تدوم أكتر من موسم.",
+      "description_en": "Denim, bomber and tailored jackets built to outlast a season.",
+      "image": "images/categories/jackets.jpg"
+    },
+    {
+      "slug": "pants",
+      "name_ar": "بناطيل",
+      "name_en": "Trousers",
+      "description_ar": "بناطيل قماش وشينو وكارجو بقصات مريحة.",
+      "description_en": "Tailored, chino and cargo trousers in relaxed cuts.",
+      "image": "images/categories/pants.jpg"
+    },
+    {
+      "slug": "jeans",
+      "name_ar": "جينز",
+      "name_en": "Jeans",
+      "description_ar": "جينز بقصات سليم ومام وواسع بخامة دنم ثقيلة.",
+      "description_en": "Slim, mom and loose jeans in heavy denim.",
+      "image": "images/categories/jeans.jpg"
+    },
+    {
+      "slug": "sportswear",
+      "name_ar": "ملابس رياضية",
+      "name_en": "Sportswear",
+      "description_ar": "قطع رياضية بتتحمل التمرين والغسيل.",
+      "description_en": "Training pieces that survive the workout and the wash.",
+      "image": "images/categories/sportswear.jpg"
+    },
+    {
+      "slug": "accessories",
+      "name_ar": "إكسسوارات",
+      "name_en": "Accessories",
+      "description_ar": "كابات وشنط وأحزمة وسكارفات تكمل اللوك.",
+      "description_en": "Caps, totes, belts and scarves that finish the look.",
+      "image": "images/categories/accessories.jpg"
+    }
+  ],
+  "products": [
+    {
+      "slug": "essential-cotton-tee",
+      "name_ar": "تيشيرت قطن أساسي",
+      "name_en": "Essential Cotton Tee",
+      "category": "tshirts",
+      "gender": "unisex",
+      "price": 349,
+      "compare_price": 449,
+      "colour_hex": "#1f1d1b",
+      "colour_ar": "أسود",
+      "colour_en": "Black",
+      "material_ar": "قطن مصري 100%",
+      "material_en": "100% Egyptian cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 24,
+      "featured": true,
+      "description_ar": "تيشيرت قطن مصري 180 جرام، قصّة عادية مش واسعة ولا ضيقة، ومقاوم للوبان بعد الغسيل.",
+      "description_en": "A 180gsm Egyptian cotton tee with a regular cut that keeps its shape after washing.",
+      "image": "images/products/essential-cotton-tee.jpg",
+      "reviews": [
+        {
+          "name": "أحمد سامي",
+          "rating": 5,
+          "comment": "القطن حقيقي وتقيل، مش بيفتح من تحت بعد الغسيل."
+        },
+        {
+          "name": "Mariam H.",
+          "rating": 4,
+          "comment": "مقاسه مظبوط، بس كنت أتمنى الألوان أكتر."
+        }
+      ]
+    },
+    {
+      "slug": "oversized-graphic-tee",
+      "name_ar": "تيشيرت أوفرسايز جرافيك",
+      "name_en": "Oversized Graphic Tee",
+      "category": "tshirts",
+      "gender": "men",
+      "price": 429,
+      "compare_price": null,
+      "colour_hex": "#d8cfc2",
+      "colour_ar": "بيج",
+      "colour_en": "Sand",
+      "material_ar": "قطن 100%",
+      "material_en": "100% cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 18,
+      "featured": false,
+      "description_ar": "قصّة أوفرسايز كتفها منزّل، جرافيك مطبوع على الصدر بيكمل مع الجينز الواسع.",
+      "description_en": "Dropped-shoulder oversized fit with a front print that works with wide jeans.",
+      "image": "images/products/oversized-graphic-tee.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "pique-polo-tee",
+      "name_ar": "تيشيرت بولو بيكيه",
+      "name_en": "Piqué Polo Tee",
+      "category": "tshirts",
+      "gender": "men",
+      "price": 549,
+      "compare_price": null,
+      "colour_hex": "#2f4a3e",
+      "colour_ar": "أخضر غامق",
+      "colour_en": "Forest",
+      "material_ar": "بيكيه قطن",
+      "material_en": "Cotton piqué",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 12,
+      "featured": false,
+      "description_ar": "بولو بيكيه بيتهوي، ياقة ثابتة مش بتلخبط، ومناسب للشغل والشياكة.",
+      "description_en": "Breathable cotton piqué with a collar that holds its shape, for work and weekends.",
+      "image": "images/products/pique-polo-tee.jpg",
+      "reviews": [
+        {
+          "name": "هشام",
+          "rating": 4,
+          "comment": "الياقة ثابتة والخامة بتتهوي."
+        }
+      ]
+    },
+    {
+      "slug": "ribbed-fitted-tee",
+      "name_ar": "تيشيرت نسائي ضيق",
+      "name_en": "Ribbed Fitted Tee",
+      "category": "tshirts",
+      "gender": "women",
+      "price": 299,
+      "compare_price": null,
+      "colour_hex": "#b9899a",
+      "colour_ar": "وردي قديم",
+      "colour_en": "Dusty rose",
+      "material_ar": "قطن مضلع",
+      "material_en": "Ribbed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 20,
+      "featured": false,
+      "description_ar": "تيشيرت مضلع بيلزق على الجسم من غير ما يضغط، بيطول مع البنطلون الواسع.",
+      "description_en": "Ribbed tee that skims the body without squeezing, great with wide trousers.",
+      "image": "images/products/ribbed-fitted-tee.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "ribbed-crop-top",
+      "name_ar": "توب كروب مضلع",
+      "name_en": "Ribbed Crop Top",
+      "category": "tshirts",
+      "gender": "women",
+      "price": 349,
+      "compare_price": null,
+      "colour_hex": "#d9c3c8",
+      "colour_ar": "روز",
+      "colour_en": "Rose",
+      "material_ar": "قطن مضلع",
+      "material_en": "Ribbed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 15,
+      "featured": false,
+      "description_ar": "كروب قصير عند الوسط، بيتلبس لوحده أو تحت قميص مفتوح.",
+      "description_en": "A cropped rib top that sits at the waist, worn alone or under an open shirt.",
+      "image": "images/products/ribbed-crop-top.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "everyday-crew-tee",
+      "name_ar": "تيشيرت رجالي بيسك",
+      "name_en": "Everyday Crew Tee",
+      "category": "tshirts",
+      "gender": "men",
+      "price": 299,
+      "compare_price": 379,
+      "colour_hex": "#f4f1ea",
+      "colour_ar": "أوف وايت",
+      "colour_en": "Off-white",
+      "material_ar": "قطن 100%",
+      "material_en": "100% cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 30,
+      "featured": false,
+      "description_ar": "التيشيرت اللي بتلبسه كل يوم: قطن ناعم، رقبة مش بتتمطط، وسعر بيسمح تجيب منه أكتر من لون.",
+      "description_en": "The tee you reach for daily: soft cotton, a neckline that keeps its shape, priced to buy in more than one colour.",
+      "image": "images/products/everyday-crew-tee.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "kids-printed-tee",
+      "name_ar": "تيشيرت أطفال مطبوع",
+      "name_en": "Kids Printed Tee",
+      "category": "tshirts",
+      "gender": "kids",
+      "price": 249,
+      "compare_price": null,
+      "colour_hex": "#e3b23c",
+      "colour_ar": "أصفر",
+      "colour_en": "Sun",
+      "material_ar": "قطن 100%",
+      "material_en": "100% cotton",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y"
+      ],
+      "stock": 22,
+      "featured": false,
+      "description_ar": "تيشيرت أطفال قطن ناعم على الجلد، طبعة بتستحمل الغسيل المتكرر.",
+      "description_en": "Soft kids cotton tee with a print that survives repeated washing.",
+      "image": "images/products/kids-printed-tee.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "linen-summer-shirt",
+      "name_ar": "قميص كتان صيفي",
+      "name_en": "Linen Summer Shirt",
+      "category": "shirts",
+      "gender": "men",
+      "price": 899,
+      "compare_price": 1099,
+      "colour_hex": "#cfc3ad",
+      "colour_ar": "بيج كتان",
+      "colour_en": "Flax",
+      "material_ar": "كتان 100%",
+      "material_en": "100% linen",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 14,
+      "featured": true,
+      "description_ar": "قميص كتان خفيف بيتهوي في الحر، قصّة مستقيمة تلبسه مفتوح فوق تيشيرت.",
+      "description_en": "Lightweight linen that breathes in the heat, cut straight to wear open over a tee.",
+      "image": "images/products/linen-summer-shirt.jpg",
+      "reviews": [
+        {
+          "name": "مصطفى",
+          "rating": 5,
+          "comment": "كتان خفيف فعلاً، مريح في الحر."
+        },
+        {
+          "name": "Ali",
+          "rating": 4,
+          "comment": "بيكرمش بسرعة زي أي كتان، بس ده طبيعي."
+        }
+      ]
+    },
+    {
+      "slug": "classic-oxford-shirt",
+      "name_ar": "قميص أكسفورد كلاسيك",
+      "name_en": "Classic Oxford Shirt",
+      "category": "shirts",
+      "gender": "men",
+      "price": 949,
+      "compare_price": null,
+      "colour_hex": "#f2efe8",
+      "colour_ar": "أبيض",
+      "colour_en": "White",
+      "material_ar": "قطن أكسفورد",
+      "material_en": "Oxford cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 16,
+      "featured": false,
+      "description_ar": "قميص أكسفورد بخامة سميكة شوية وياقة زرار، ينفع مكتب ومناسبة.",
+      "description_en": "A slightly heavier oxford with a button-down collar, for the office and beyond.",
+      "image": "images/products/classic-oxford-shirt.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "satin-relaxed-shirt",
+      "name_ar": "قميص ساتان نسائي",
+      "name_en": "Satin Relaxed Shirt",
+      "category": "shirts",
+      "gender": "women",
+      "price": 799,
+      "compare_price": null,
+      "colour_hex": "#7d2f36",
+      "colour_ar": "نبيتي",
+      "colour_en": "Burgundy",
+      "material_ar": "ساتان بولي",
+      "material_en": "Satin blend",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 13,
+      "featured": false,
+      "description_ar": "قميص ساتان لامع بشكل هادي، واسع شوية على الجسم وبيلمع في الإضاءة.",
+      "description_en": "A softly lustrous satin shirt, relaxed through the body.",
+      "image": "images/products/satin-relaxed-shirt.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "striped-poplin-shirt",
+      "name_ar": "قميص مقلم بوبلين",
+      "name_en": "Striped Poplin Shirt",
+      "category": "shirts",
+      "gender": "men",
+      "price": 849,
+      "compare_price": null,
+      "colour_hex": "#dfe3e6",
+      "colour_ar": "مقلم أزرق",
+      "colour_en": "Blue stripe",
+      "material_ar": "بوبلين قطن",
+      "material_en": "Cotton poplin",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 15,
+      "featured": false,
+      "description_ar": "قميص مقلم بخطوط رفيعة، خامة بوبلين مكوية بسهولة.",
+      "description_en": "Fine-striped poplin shirt that irons flat in seconds.",
+      "image": "images/products/striped-poplin-shirt.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "linen-shirt-dress",
+      "name_ar": "قميص كتان طويل نسائي",
+      "name_en": "Linen Shirt Dress",
+      "category": "shirts",
+      "gender": "women",
+      "price": 1299,
+      "compare_price": null,
+      "colour_hex": "#b8a48c",
+      "colour_ar": "بيج فاتح",
+      "colour_en": "Oat",
+      "material_ar": "كتان مخلوط",
+      "material_en": "Linen blend",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 9,
+      "featured": true,
+      "description_ar": "قميص طويل من الكتان المخلوط بحزام وسط، ينفع شغل وخروجة.",
+      "description_en": "A long linen-blend shirt dress with a waist belt, office to evening.",
+      "image": "images/products/linen-shirt-dress.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "heavyweight-hoodie",
+      "name_ar": "هودي ثقيل بقبعة",
+      "name_en": "Heavyweight Hoodie",
+      "category": "hoodies",
+      "gender": "unisex",
+      "price": 1099,
+      "compare_price": 1299,
+      "colour_hex": "#3a3f46",
+      "colour_ar": "رمادي فحمي",
+      "colour_en": "Charcoal",
+      "material_ar": "قطن مفرش 400 جرام",
+      "material_en": "400gsm brushed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 17,
+      "featured": true,
+      "description_ar": "هودي 400 جرام مفرش من جوه، كابوشة مبطنة وجيب كنغر، بيدفى من غير ما يتقل.",
+      "description_en": "A 400gsm brushed-back hoodie with a lined hood and kangaroo pocket, warm without the bulk.",
+      "image": "images/products/heavyweight-hoodie.jpg",
+      "reviews": [
+        {
+          "name": "يوسف عادل",
+          "rating": 5,
+          "comment": "أتقل من المتوقع بالخير، دافي جدًا وشكله شيك."
+        },
+        {
+          "name": "Nour",
+          "rating": 5,
+          "comment": "طلبت مقاسي وطلع مظبوط، الخامة ممتازة."
+        },
+        {
+          "name": "كريم",
+          "rating": 4,
+          "comment": "الجيب الكبير مريح، بس اللون أغمق شوية من الصورة."
+        }
+      ]
+    },
+    {
+      "slug": "zip-up-hoodie",
+      "name_ar": "هودي زيبر",
+      "name_en": "Zip-Up Hoodie",
+      "category": "hoodies",
+      "gender": "men",
+      "price": 1199,
+      "compare_price": null,
+      "colour_hex": "#55524d",
+      "colour_ar": "رمادي",
+      "colour_en": "Grey",
+      "material_ar": "قطن مفرش",
+      "material_en": "Brushed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 14,
+      "featured": false,
+      "description_ar": "هودي بسحاب كامل، بيتلبس مفتوح فوق تيشيرت أو مقفول لوحده.",
+      "description_en": "Full-zip hoodie that layers open over a tee or closes on its own.",
+      "image": "images/products/zip-up-hoodie.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "cropped-hoodie",
+      "name_ar": "هودي نسائي كروب",
+      "name_en": "Cropped Hoodie",
+      "category": "hoodies",
+      "gender": "women",
+      "price": 899,
+      "compare_price": null,
+      "colour_hex": "#c9a27a",
+      "colour_ar": "كاميل",
+      "colour_en": "Camel",
+      "material_ar": "قطن مفرش خفيف",
+      "material_en": "Light brushed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 11,
+      "featured": false,
+      "description_ar": "كروب هودي عند الوسط، مناسب مع بنطلون هاي وست.",
+      "description_en": "Cropped hoodie that lands at the waist, made for high-waist bottoms.",
+      "image": "images/products/cropped-hoodie.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "kids-hoodie",
+      "name_ar": "هودي أطفال",
+      "name_en": "Kids Hoodie",
+      "category": "hoodies",
+      "gender": "kids",
+      "price": 599,
+      "compare_price": null,
+      "colour_hex": "#4f6f8f",
+      "colour_ar": "أزرق",
+      "colour_en": "Blue",
+      "material_ar": "قطن مفرش",
+      "material_en": "Brushed cotton",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y"
+      ],
+      "stock": 20,
+      "featured": false,
+      "description_ar": "هودي أطفال ناعم من جوه، بيتغسل في الغسالة من غير ما يفقد لونه.",
+      "description_en": "Soft-lined kids hoodie that keeps its colour in the machine.",
+      "image": "images/products/kids-hoodie.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "oversized-hoodie",
+      "name_ar": "هودي أوفرسايز",
+      "name_en": "Oversized Hoodie",
+      "category": "hoodies",
+      "gender": "unisex",
+      "price": 1249,
+      "compare_price": null,
+      "colour_hex": "#8a7f74",
+      "colour_ar": "رمادي دافي",
+      "colour_en": "Warm grey",
+      "material_ar": "قطن مفرش",
+      "material_en": "Brushed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 10,
+      "featured": false,
+      "description_ar": "أوسع من الهودي العادي بدرجة، أكمام أطول وجيب أعمق.",
+      "description_en": "A size up from a regular hoodie, with longer sleeves and a deeper pocket.",
+      "image": "images/products/oversized-hoodie.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "denim-trucker-jacket",
+      "name_ar": "جاكيت جينز",
+      "name_en": "Denim Trucker Jacket",
+      "category": "jackets",
+      "gender": "unisex",
+      "price": 1599,
+      "compare_price": null,
+      "colour_hex": "#3f5a74",
+      "colour_ar": "أزرق دنم",
+      "colour_en": "Denim blue",
+      "material_ar": "دنم 12 أونصة",
+      "material_en": "12oz denim",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 8,
+      "featured": true,
+      "description_ar": "جاكيت دنم 12 أونصة، بيطلع أحلى مع الوقت ومع كل غسلة.",
+      "description_en": "A 12oz denim trucker that only looks better with wear and washing.",
+      "image": "images/products/denim-trucker-jacket.jpg",
+      "reviews": [
+        {
+          "name": "Omar T.",
+          "rating": 5,
+          "comment": "الدنم سميك وبيتحسن مع الوقت."
+        },
+        {
+          "name": "حسام",
+          "rating": 4,
+          "comment": "الطول مناسب، بس الأكمام طويلة شوية."
+        }
+      ]
+    },
+    {
+      "slug": "bomber-jacket",
+      "name_ar": "جاكيت بومبر",
+      "name_en": "Bomber Jacket",
+      "category": "jackets",
+      "gender": "men",
+      "price": 1899,
+      "compare_price": 2199,
+      "colour_hex": "#23262b",
+      "colour_ar": "أسود",
+      "colour_en": "Black",
+      "material_ar": "بولي مقاوم للمياه",
+      "material_en": "Water-resistant poly",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 7,
+      "featured": false,
+      "description_ar": "بومبر خفيف بيقفل على الجو، أستيك في الأكمام والوسط.",
+      "description_en": "A light bomber that cuts the wind, ribbed cuffs and hem.",
+      "image": "images/products/bomber-jacket.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "tailored-blazer",
+      "name_ar": "بليزر نسائي",
+      "name_en": "Tailored Blazer",
+      "category": "jackets",
+      "gender": "women",
+      "price": 1749,
+      "compare_price": null,
+      "colour_hex": "#4a4038",
+      "colour_ar": "بني",
+      "colour_en": "Brown",
+      "material_ar": "خامة صوف مخلوطة",
+      "material_en": "Wool blend",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 6,
+      "featured": false,
+      "description_ar": "بليزر بقصّة مستقيمة وكتف مظبوط، ينفع على قميص أو تيشيرت.",
+      "description_en": "A straight-cut blazer with a clean shoulder, over a shirt or a tee.",
+      "image": "images/products/tailored-blazer.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "faux-leather-jacket",
+      "name_ar": "جاكيت جلد صناعي",
+      "name_en": "Faux Leather Jacket",
+      "category": "jackets",
+      "gender": "women",
+      "price": 1999,
+      "compare_price": null,
+      "colour_hex": "#1a1a1c",
+      "colour_ar": "أسود",
+      "colour_en": "Black",
+      "material_ar": "جلد صناعي",
+      "material_en": "Faux leather",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 5,
+      "featured": true,
+      "description_ar": "جاكيت جلد صناعي بخامة طرية، سحاب ميتال ومبطن من جوه.",
+      "description_en": "Soft faux leather with a metal zip and a full lining.",
+      "image": "images/products/faux-leather-jacket.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "wide-leg-trousers",
+      "name_ar": "بنطلون قماش واسع",
+      "name_en": "Wide-Leg Trousers",
+      "category": "pants",
+      "gender": "women",
+      "price": 899,
+      "compare_price": null,
+      "colour_hex": "#6b6157",
+      "colour_ar": "رمادي بني",
+      "colour_en": "Taupe",
+      "material_ar": "بولي مخلوط",
+      "material_en": "Poly blend",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 12,
+      "featured": false,
+      "description_ar": "بنطلون واسع بخصر عالي وكسرة أمامية، بيطول مع الكعب.",
+      "description_en": "High-waist wide-leg trousers with a front crease, cut long for heels.",
+      "image": "images/products/wide-leg-trousers.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "slim-chino",
+      "name_ar": "بنطلون شينو",
+      "name_en": "Slim Chino",
+      "category": "pants",
+      "gender": "men",
+      "price": 749,
+      "compare_price": null,
+      "colour_hex": "#a89272",
+      "colour_ar": "بيج",
+      "colour_en": "Khaki",
+      "material_ar": "قطن تويل",
+      "material_en": "Cotton twill",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 18,
+      "featured": false,
+      "description_ar": "شينو قطن تويل بقصّة سليم مش ضيقة، فيه جيوب جانبية مخفية.",
+      "description_en": "Slim-not-tight cotton twill chinos with hidden side pockets.",
+      "image": "images/products/slim-chino.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "cargo-pants",
+      "name_ar": "بنطلون كارجو",
+      "name_en": "Cargo Pants",
+      "category": "pants",
+      "gender": "men",
+      "price": 949,
+      "compare_price": 1099,
+      "colour_hex": "#4b4f3f",
+      "colour_ar": "زيتي",
+      "colour_en": "Olive",
+      "material_ar": "قطن ريبستوب",
+      "material_en": "Cotton ripstop",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 15,
+      "featured": false,
+      "description_ar": "كارجو ريبستوب بجيوب واسعة وأستيك في الخصر، عملي ومريح.",
+      "description_en": "Ripstop cargos with roomy pockets and an elastic waist.",
+      "image": "images/products/cargo-pants.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "kids-joggers",
+      "name_ar": "بنطلون أطفال جوج",
+      "name_en": "Kids Joggers",
+      "category": "pants",
+      "gender": "kids",
+      "price": 399,
+      "compare_price": null,
+      "colour_hex": "#6d6a63",
+      "colour_ar": "رمادي",
+      "colour_en": "Grey",
+      "material_ar": "قطن مخلوط",
+      "material_en": "Cotton blend",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y"
+      ],
+      "stock": 24,
+      "featured": false,
+      "description_ar": "جوج أطفال بخصر مطاطي، بيتحرك فيه براحته.",
+      "description_en": "Kids joggers with an elastic waist, built for running around.",
+      "image": "images/products/kids-joggers.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "tapered-joggers",
+      "name_ar": "بنطلون رياضي",
+      "name_en": "Tapered Joggers",
+      "category": "sportswear",
+      "gender": "unisex",
+      "price": 699,
+      "compare_price": null,
+      "colour_hex": "#2f3b3f",
+      "colour_ar": "رمادي غامق",
+      "colour_en": "Slate",
+      "material_ar": "قطن بولي",
+      "material_en": "Cotton poly",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 16,
+      "featured": false,
+      "description_ar": "جوج ضيق من تحت، خامة بتشد العرق وبتنشف بسرعة.",
+      "description_en": "Tapered joggers in a quick-drying sweat-wicking blend.",
+      "image": "images/products/tapered-joggers.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "slim-fit-jeans",
+      "name_ar": "جينز سليم",
+      "name_en": "Slim Fit Jeans",
+      "category": "jeans",
+      "gender": "men",
+      "price": 1099,
+      "compare_price": null,
+      "colour_hex": "#2f4257",
+      "colour_ar": "أزرق غامق",
+      "colour_en": "Indigo",
+      "material_ar": "دنم 11 أونصة",
+      "material_en": "11oz denim",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 14,
+      "featured": true,
+      "description_ar": "جينز سليم بدنم 11 أونصة، مرن شوية عشان الحرك��.",
+      "description_en": "Slim jeans in 11oz denim with a touch of stretch for movement.",
+      "image": "images/products/slim-fit-jeans.jpg",
+      "reviews": [
+        {
+          "name": "محمود ع.",
+          "rating": 5,
+          "comment": "مرن ومريح، مش ضيق على الرجل."
+        },
+        {
+          "name": "Tarek",
+          "rating": 4,
+          "comment": "اللون جميل، الطول محتاج تقصير بسيط."
+        }
+      ]
+    },
+    {
+      "slug": "mom-fit-jeans",
+      "name_ar": "جينز مام فيت",
+      "name_en": "Mom Fit Jeans",
+      "category": "jeans",
+      "gender": "women",
+      "price": 999,
+      "compare_price": 1199,
+      "colour_hex": "#5b7c9d",
+      "colour_ar": "أزرق فاتح",
+      "colour_en": "Light blue",
+      "material_ar": "دنم 100% قطن",
+      "material_en": "100% cotton denim",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 13,
+      "featured": false,
+      "description_ar": "مام فيت بخصر عالي وطرف مشدود، شكل التسعينات.",
+      "description_en": "High-waist mom jeans with a tapered leg, straight out of the nineties.",
+      "image": "images/products/mom-fit-jeans.jpg",
+      "reviews": [
+        {
+          "name": "Dina",
+          "rating": 5,
+          "comment": "القصّة تحفة، بيلبس مع أي حاجة."
+        }
+      ]
+    },
+    {
+      "slug": "loose-fit-jeans",
+      "name_ar": "جينز واسع",
+      "name_en": "Loose Fit Jeans",
+      "category": "jeans",
+      "gender": "unisex",
+      "price": 1149,
+      "compare_price": null,
+      "colour_hex": "#3b4a5c",
+      "colour_ar": "أزرق متوسط",
+      "colour_en": "Mid blue",
+      "material_ar": "دنم 12 أونصة",
+      "material_en": "12oz denim",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 11,
+      "featured": false,
+      "description_ar": "جينز واسع من الفخذ، بيفضل مظبوط عند الكاحل.",
+      "description_en": "Loose through the thigh with a clean line to the ankle.",
+      "image": "images/products/loose-fit-jeans.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "straight-jeans",
+      "name_ar": "جينز مستقيم",
+      "name_en": "Straight Jeans",
+      "category": "jeans",
+      "gender": "men",
+      "price": 1049,
+      "compare_price": null,
+      "colour_hex": "#4a5b6d",
+      "colour_ar": "أزرق",
+      "colour_en": "Blue",
+      "material_ar": "دنم 12 أونصة",
+      "material_en": "12oz denim",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 12,
+      "featured": false,
+      "description_ar": "قصّة مستقيمة كلاسيك، بتقعد صح على أي مقاس.",
+      "description_en": "A classic straight leg that sits right at every size.",
+      "image": "images/products/straight-jeans.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "performance-leggings",
+      "name_ar": "ليجن رياضي",
+      "name_en": "Performance Leggings",
+      "category": "sportswear",
+      "gender": "women",
+      "price": 649,
+      "compare_price": null,
+      "colour_hex": "#1c1c1c",
+      "colour_ar": "أسود",
+      "colour_en": "Black",
+      "material_ar": "بولي إيلاستين",
+      "material_en": "Poly elastane",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 20,
+      "featured": true,
+      "description_ar": "ليجن بخصر عالي وجيب مخفي، مش شفاف مهما اتحرك.",
+      "description_en": "High-waist leggings with a hidden pocket that stay opaque through any movement.",
+      "image": "images/products/performance-leggings.jpg",
+      "reviews": [
+        {
+          "name": "Sara",
+          "rating": 5,
+          "comment": "مش شفاف خالص وماسك كويس."
+        },
+        {
+          "name": "منة",
+          "rating": 5,
+          "comment": "الخصر العالي مريح جدًا في التمرين."
+        }
+      ]
+    },
+    {
+      "slug": "training-tank",
+      "name_ar": "توب رياضي",
+      "name_en": "Training Tank",
+      "category": "sportswear",
+      "gender": "women",
+      "price": 449,
+      "compare_price": null,
+      "colour_hex": "#7a8b6f",
+      "colour_ar": "زيتي فاتح",
+      "colour_en": "Sage",
+      "material_ar": "بولي مخلوط",
+      "material_en": "Poly blend",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 18,
+      "featured": false,
+      "description_ar": "توب رياضي بظهر مفتوح، خفيف وبيتهوي.",
+      "description_en": "An open-back training tank, light and breathable.",
+      "image": "images/products/training-tank.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "training-shorts",
+      "name_ar": "شورت رياضي",
+      "name_en": "Training Shorts",
+      "category": "sportswear",
+      "gender": "men",
+      "price": 499,
+      "compare_price": null,
+      "colour_hex": "#2a3138",
+      "colour_ar": "رمادي",
+      "colour_en": "Graphite",
+      "material_ar": "بولي ريبستوب",
+      "material_en": "Poly ripstop",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 22,
+      "featured": false,
+      "description_ar": "شورت 7 بوصة ببطانة داخلية وجيب للسكينة.",
+      "description_en": "7-inch training shorts with a liner and a phone pocket.",
+      "image": "images/products/training-shorts.jpg",
+      "reviews": [
+        {
+          "name": "Kareem",
+          "rating": 5,
+          "comment": "خفيف وبينشف بسرعة، الجيب الداخلي مفيد."
+        }
+      ]
+    },
+    {
+      "slug": "fleece-training-hoodie",
+      "name_ar": "هودي رياضي",
+      "name_en": "Fleece Training Hoodie",
+      "category": "sportswear",
+      "gender": "men",
+      "price": 999,
+      "compare_price": null,
+      "colour_hex": "#38414a",
+      "colour_ar": "رمادي مزرق",
+      "colour_en": "Blue grey",
+      "material_ar": "قطن مفرش",
+      "material_en": "Brushed cotton",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 12,
+      "featured": false,
+      "description_ar": "هودي رياضي بخامة مفرش، بيتلبس قبل وبعد التمرين.",
+      "description_en": "A brushed fleece hoodie for before and after training.",
+      "image": "images/products/fleece-training-hoodie.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "cotton-cap",
+      "name_ar": "كاب قطن",
+      "name_en": "Cotton Cap",
+      "category": "accessories",
+      "gender": "unisex",
+      "price": 249,
+      "compare_price": null,
+      "colour_hex": "#23262b",
+      "colour_ar": "أسود",
+      "colour_en": "Black",
+      "material_ar": "قطن تويل",
+      "material_en": "Cotton twill",
+      "sizes": [
+        "One size"
+      ],
+      "stock": 30,
+      "featured": false,
+      "description_ar": "كاب قطن بقفل معدني في الضهر، مقاسه بيتظبط.",
+      "description_en": "A cotton cap with an adjustable metal clasp.",
+      "image": "images/products/cotton-cap.jpg",
+      "reviews": [
+        {
+          "name": "زياد",
+          "rating": 4,
+          "comment": "مقاسه بيتظبط وخامة نضيفة."
+        }
+      ]
+    },
+    {
+      "slug": "canvas-tote",
+      "name_ar": "شنطة كتف كانفس",
+      "name_en": "Canvas Tote",
+      "category": "accessories",
+      "gender": "unisex",
+      "price": 399,
+      "compare_price": null,
+      "colour_hex": "#c4b39a",
+      "colour_ar": "بيج",
+      "colour_en": "Natural",
+      "material_ar": "كانفس 12 أونصة",
+      "material_en": "12oz canvas",
+      "sizes": [
+        "One size"
+      ],
+      "stock": 25,
+      "featured": false,
+      "description_ar": "توت كانفس سميك بيشيل لابتوب 14 بوصة.",
+      "description_en": "A heavy canvas tote that swallows a 14-inch laptop.",
+      "image": "images/products/canvas-tote.jpg",
+      "reviews": [
+        {
+          "name": "Rania",
+          "rating": 5,
+          "comment": "شايلة اللابتوب والكتب من غير ما تتني."
+        }
+      ]
+    },
+    {
+      "slug": "leather-belt",
+      "name_ar": "حزام جلد",
+      "name_en": "Leather Belt",
+      "category": "accessories",
+      "gender": "men",
+      "price": 549,
+      "compare_price": null,
+      "colour_hex": "#3a2a20",
+      "colour_ar": "بني غامق",
+      "colour_en": "Dark brown",
+      "material_ar": "جلد طبيعي",
+      "material_en": "Full-grain leather",
+      "sizes": [
+        "One size"
+      ],
+      "stock": 20,
+      "featured": false,
+      "description_ar": "حزام جلد طبيعي بإبزيم مطفي، بيدوم سنين.",
+      "description_en": "Full-grain leather with a matte buckle, built to last years.",
+      "image": "images/products/leather-belt.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "wool-scarf",
+      "name_ar": "سكارف صوف",
+      "name_en": "Wool Scarf",
+      "category": "accessories",
+      "gender": "unisex",
+      "price": 449,
+      "compare_price": 549,
+      "colour_hex": "#7d3a34",
+      "colour_ar": "نبيتي",
+      "colour_en": "Burgundy",
+      "material_ar": "صوف مخلوط",
+      "material_en": "Wool blend",
+      "sizes": [
+        "One size"
+      ],
+      "stock": 16,
+      "featured": false,
+      "description_ar": "سكارف صوف ناعم مش بيحرش، طويل كفاية يتلف مرتين.",
+      "description_en": "A soft non-itch wool scarf, long enough to wrap twice.",
+      "image": "images/products/wool-scarf.jpg",
+      "reviews": [
+        {
+          "name": "عمرو",
+          "rating": 4,
+          "comment": "دافي ومش بيحرش، لونه غامق حلو."
+        }
+      ]
+    },
+    {
+      "slug": "silk-scarf",
+      "name_ar": "سكارف حرير",
+      "name_en": "Silk Scarf",
+      "category": "accessories",
+      "gender": "women",
+      "price": 499,
+      "compare_price": null,
+      "colour_hex": "#9c6b4f",
+      "colour_ar": "كاراميل",
+      "colour_en": "Caramel",
+      "material_ar": "حرير مخلوط",
+      "material_en": "Silk blend",
+      "sizes": [
+        "One size"
+      ],
+      "stock": 14,
+      "featured": false,
+      "description_ar": "سكارف حرير خفيف، ينفع على الرقبة أو على شنطة.",
+      "description_en": "A light silk scarf for the neck or a bag handle.",
+      "image": "images/products/silk-scarf.jpg",
+      "reviews": []
+    },
+    {
+      "slug": "beanie",
+      "name_ar": "طاقية بيفي",
+      "name_en": "Beanie",
+      "category": "accessories",
+      "gender": "unisex",
+      "price": 199,
+      "compare_price": null,
+      "colour_hex": "#6b4b3a",
+      "colour_ar": "بني",
+      "colour_en": "Brown",
+      "material_ar": "صوف أكريليك",
+      "material_en": "Acrylic knit",
+      "sizes": [
+        "One size"
+      ],
+      "stock": 28,
+      "featured": false,
+      "description_ar": "طاقية تريكو بمطاط، مقاس واحد يلبس الكل.",
+      "description_en": "Ribbed knit beanie, one size fits most.",
+      "image": "images/products/beanie.jpg",
+      "reviews": []
+    }
+  ]
+}

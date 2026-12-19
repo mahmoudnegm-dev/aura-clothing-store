@@ -10,8 +10,9 @@ use Illuminate\Support\Str;
 class Product extends Model
 {
     protected $fillable = [
-        'category_id', 'name_ar', 'name_en', 'slug', 'sku', 'description_ar',
-        'description_en', 'price', 'compare_price', 'stock', 'is_active', 'is_featured',
+        'category_id', 'gender', 'name_ar', 'name_en', 'slug', 'sku', 'description_ar',
+        'description_en', 'material_ar', 'material_en', 'price', 'compare_price', 'stock',
+        'is_active', 'is_featured',
     ];
 
     protected $casts = [
@@ -40,6 +41,11 @@ class Product extends Model
     public function reviews(): HasMany
     {
         return $this->hasMany(Review::class);
+    }
+
+    public function wishlists(): HasMany
+    {
+        return $this->hasMany(Wishlist::class);
     }
 
     public function approvedReviews(): HasMany
@@ -128,6 +134,26 @@ class Product extends Model
         $avg = $this->approvedReviews()->avg('rating');
 
         return $avg === null ? null : round((float) $avg, 1);
+    }
+
+
+    public function getGenderLabelAttribute(): string
+    {
+        return __('shop.gender.'.$this->gender);
+    }
+
+    public function getMaterialAttribute(): ?string
+    {
+        return app()->getLocale() === 'ar' ? $this->material_ar : $this->material_en;
+    }
+
+    public function scopeForGender($query, ?string $gender)
+    {
+        if (! $gender) {
+            return $query;
+        }
+
+        return $query->where(fn ($q) => $q->where('gender', $gender)->orWhere('gender', 'unisex'));
     }
 
     public function scopeActive($query)

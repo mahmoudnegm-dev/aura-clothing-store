@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Order extends Model
@@ -10,7 +11,7 @@ class Order extends Model
     public const STATUSES = ['pending', 'confirmed', 'shipped', 'delivered', 'cancelled'];
 
     protected $fillable = [
-        'order_number', 'customer_name', 'customer_phone', 'customer_email',
+        'user_id', 'order_number', 'customer_name', 'customer_phone', 'customer_email',
         'governorate', 'city', 'address', 'notes', 'subtotal', 'discount',
         'shipping', 'total', 'coupon_code', 'payment_method', 'status',
     ];
@@ -21,6 +22,11 @@ class Order extends Model
         'shipping' => 'decimal:2',
         'total' => 'decimal:2',
     ];
+
+    public function user(): BelongsTo
+    {
+        return $this->belongsTo(User::class);
+    }
 
     public function items(): HasMany
     {

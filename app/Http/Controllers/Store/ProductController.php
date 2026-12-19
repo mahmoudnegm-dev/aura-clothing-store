@@ -29,13 +29,27 @@ class ProductController extends Controller
             'color' => ['nullable', 'string', 'max:60'],
             'min' => ['nullable', 'numeric', 'min:0'],
             'max' => ['nullable', 'numeric', 'min:0'],
-            'sort' => ['nullable', 'in:newest,price_asc,price_desc,name'],
+            'sort' => ['nullable', 'in:newest,price_asc,price_desc,name,rating'],
+            'gender' => ['nullable', 'in:men,women,kids,unisex'],
+            'tag' => ['nullable', 'in:new,featured,sale'],
         ]);
 
         $query = Product::active()->with(['images', 'variants', 'category']);
 
         if ($category) {
             $query->where('category_id', $category->id);
+        }
+
+        if (! empty($filters['gender'])) {
+            $query->forGender($filters['gender']);
+        }
+
+        if (($filters['tag'] ?? null) === 'sale') {
+            $query->whereNotNull('compare_price')->whereColumn('compare_price', '>', 'price');
+        } elseif (($filters['tag'] ?? null) === 'new') {
+            $query->where('created_at', '>=', now()->subDays(30));
+        } elseif (($filters['tag'] ?? null) === 'featured') {
+            $query->where('is_featured', true);
         }
 
         if (! empty($filters['q'])) {
@@ -71,6 +85,7 @@ class ProductController extends Controller
             'price_asc' => $query->orderBy('price'),
             'price_desc' => $query->orderByDesc('price'),
             'name' => $query->orderBy('name_'.(app()->getLocale() === 'ar' ? 'ar' : 'en')),
+            'rating' => $query->withAvg(['approvedReviews as rating_avg'], 'rating')->orderByDesc('rating_avg'),
             default => $query->latest(),
         };
 
@@ -79,6 +94,9 @@ class ProductController extends Controller
         $base = Product::active()->with('variants');
         if ($category) {
             $base->where('category_id', $category->id);
+        }
+        if (! empty($filters['gender'])) {
+            $base->forGender($filters['gender']);
         }
         $all = $base->get();
         $sizes = $all->flatMap(fn ($p) => $p->variants->where('stock', '>', 0)->pluck('size'))
@@ -110,6 +128,9 @@ class ProductController extends Controller
 
         $reviews = $product->approvedReviews()->get();
 
-        return view('store.product', compact('product', 'related', 'reviews'));
+        $inWishlist = auth()->check()
+            && $product->wishlists()->where('user_id', auth()->id())->exists();
+
+        return view('store.product', compact('product', 'related', 'reviews', 'inWishlist'));
     }
 }

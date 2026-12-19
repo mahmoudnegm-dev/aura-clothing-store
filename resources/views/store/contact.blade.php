@@ -50,4 +50,43 @@
             <a href="{{ route('track.form') }}" class="btn btn--ghost" style="margin-top:16px">{{ __('shop.nav.track') }}</a>
         </div>
     </div>
+
+    <div class="container" style="margin-top: var(--sp-6)">
+        <div class="card">
+            <h3>{{ __('shop.contact.form_title') }}</h3>
+            <p class="muted" style="font-size:14px;margin-top:8px">{{ __('shop.contact.form_lead') }}</p>
+
+            <form method="post" action="{{ route('contact.send') }}" style="margin-top:18px">
+                @csrf
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="c-name">{{ __('shop.checkout.name') }}</label>
+                        <input id="c-name" type="text" name="name" value="{{ old('name', auth()->user()->name ?? '') }}" required maxlength="80">
+                        @error('name')<span class="field__error">{{ $message }}</span>@enderror
+                    </div>
+                    <div class="field">
+                        <label for="c-email">{{ __('shop.checkout.email') }}</label>
+                        <input id="c-email" type="email" name="email" value="{{ old('email', auth()->user()->email ?? '') }}" required maxlength="120" dir="ltr">
+                        @error('email')<span class="field__error">{{ $message }}</span>@enderror
+                    </div>
+                    <div class="field">
+                        <label for="c-phone">{{ __('shop.checkout.phone') }}</label>
+                        <input id="c-phone" type="text" name="phone" value="{{ old('phone') }}" maxlength="20" dir="ltr" placeholder="01xxxxxxxxx">
+                        @error('phone')<span class="field__error">{{ $message }}</span>@enderror
+                    </div>
+                    <div class="field">
+                        <label for="c-subject">{{ __('shop.contact.subject') }}</label>
+                        <input id="c-subject" type="text" name="subject" value="{{ old('subject') }}" maxlength="120">
+                        @error('subject')<span class="field__error">{{ $message }}</span>@enderror
+                    </div>
+                </div>
+                <div class="field" style="margin-top:14px">
+                    <label for="c-message">{{ __('shop.contact.message') }}</label>
+                    <textarea id="c-message" name="message" rows="5" required maxlength="2000">{{ old('message') }}</textarea>
+                    @error('message')<span class="field__error">{{ $message }}</span>@enderror
+                </div>
+                <button type="submit" class="btn btn--accent" style="margin-top:16px">{{ __('shop.contact.send') }}</button>
+            </form>
+        </div>
+    </div>
 @endsection
