@@ -2,8 +2,8 @@
 
 return [
     'demo' => [
-        'title' => 'Demo build over HTTP',
-        'text' => 'This demo has no SSL certificate yet. Do not enter real data (passwords, orders, addresses) until HTTPS is enabled.',
+        'title' => 'Demo build',
+        'text' => 'This is a demo build. Anything you enter may be wiped at any time. Do not enter real data (passwords, orders, addresses) unless you accept it living on a demo instance.',
     ],
     'common' => [
         'skip' => 'Skip to content',

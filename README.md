@@ -2,9 +2,9 @@
 
 A complete, production-shaped online clothing store: storefront + admin dashboard, Arabic (RTL) and English, cash on delivery, sizes and colours per product, and a real database.
 
-**Live demo:** http://aura-store.atwebpages.com
+**Live demo:** https://aura-clothing.infinityfreeapp.com
 
-> **Demo notice:** the live copy runs over plain HTTP because the free hosting plan does not include an SSL certificate. Treat it as a UI demo only: do not enter real passwords, orders, addresses or customer data there. The dashboard login lives at `/admin/login` on that host.
+> **Demo notice:** the live copy is a demo build on free hosting, served over HTTPS with a valid certificate. Treat it as a demo: do not enter real passwords, orders, addresses or customer data there. The dashboard login lives at `/admin/login` on that host.
 >
 > **The live catalog is intentionally empty:** no demo products, prices or orders. Add real products from the admin dashboard.
 
@@ -14,7 +14,7 @@ A complete, production-shaped online clothing store: storefront + admin dashboar
 
 متجر إلكتروني كامل — واجهة متجر + لوحة تحكم — عربي (RTL) وإنجليزي، دفع عند الاستلام، مقاسات وألوان لكل منتج، وقاعدة بيانات حقيقية.
 
-- **النسخة الحية ديمو على HTTP** (الخطة المجانية مفيهاش شهادة SSL): متسجلش فيها بيانات حقيقية — باسوردات، أوردرات، عناوين، أو بيانات عملاء — لحد ما يتم تفعيل HTTPS.
+- **النسخة الحية ديمو على استضافة مجانية مع HTTPS وشهادة سارية**: برضه متسجلش فيها بيانات حقيقية — باسوردات، أوردرات، عناوين، أو بيانات عملاء — لأنها نسخة تجريبية ممكن تتمسح.
 - **الكتالوج على الموقع الحي فاضي بالقصد:** مفيش منتجات أو أسعار أو أوردرات وهمية. ضيف منتجاتك الحقيقية من لوحة التحكم.
 
 ---
@@ -92,7 +92,7 @@ php artisan test
 
 ## Deployment notes
 
-**HTTPS is required before real use.** The current live copy is a demo on HTTP because the free hosting tier has no SSL. Before real customers or real admin use, move it to a host with a free certificate (or a custom domain with Let's Encrypt) and set `APP_URL` to the https address.
+**HTTPS is required before real use.** The current live copy is a demo on free hosting with HTTPS enabled (valid certificate) and `APP_URL` set to the https address. Before real customers or real admin use, move it to a host you control with a certificate for your own domain.
 - Point the web root at `public/` if you can. On shared hosting where the document root is fixed, the included root `.htaccess` rewrites every request into `public/`.
 - `storage/` and `bootstrap/cache/` must be writable by PHP.
 - Production `.env` needs `APP_ENV=production`, `APP_DEBUG=false`, a real `APP_KEY`, and MySQL credentials.
