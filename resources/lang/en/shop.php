@@ -2,8 +2,8 @@
 
 return [
     'demo' => [
-        'title' => 'Demo build',
-        'text' => 'This is a demo build. Anything you enter may be wiped at any time. Do not enter real data (passwords, orders, addresses) unless you accept it living on a demo instance.',
+        'title' => 'Staff area',
+        'text' => 'This dashboard is for store staff only. Sign in with your own account; activity here is logged against it.',
     ],
     'common' => [
         'skip' => 'Skip to content',
